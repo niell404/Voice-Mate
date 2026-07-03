@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/edtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Judul Jadwal"
+        android:inputType="textCapSentences"/>
+
+    <EditText
+        android:id="@+id/edtDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:focusable="false"
+        android:clickable="true"
+        android:hint="Pilih Tanggal"
+        android:drawableStart="@android:drawable/ic_menu_my_calendar"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/edtTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:focusable="false"
+        android:clickable="true"
+        android:hint="Pilih Jam"
+        android:drawableStart="@android:drawable/ic_lock_idle_alarm"
+        android:padding="12dp"/>
+
+</LinearLayout>

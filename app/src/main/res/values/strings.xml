@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">VoiceMate</string>
+
+    <string name="welcome">Good Morning</string>
+    <string name="subtitle">Your Daily Voice Assistant</string>
+
+    <string name="tap_to_speak">Tap to Speak</string>
+
+    <string name="listening">Listening...</string>
+
+    <string name="ready">Ready</string>
+
+    <string name="today_schedule">Today Schedule</string>
+
+    <string name="recent_notes">Recent Notes</string>
+
+    <string name="last_command">Last Command</string>
+
+    <string name="no_schedule">No schedule today</string>
+
+    <string name="no_notes">No notes yet</string>
+
+    <string name="speak_now">Speak now...</string>
+
+    <string name="voice_not_supported">Speech recognition is not supported.</string>
+
+    <string name="repeat">Repeat</string>
+
+    <string name="cmd_time">What time is it?</string>
+
+    <string name="cmd_date">What day is today?</string>
+
+    <string name="cmd_create_note">Create note</string>
+
+    <string name="cmd_read_notes">Read notes</string>
+
+    <string name="cmd_add_schedule">Add schedule</string>
+
+    <string name="cmd_read_schedule">Read schedule</string>
+
+    <string name="developer">by Pniel Timotius Dima</string>
+
+    <string name="version">Version 1.0</string>
+
+    <string name="save">Save</string>
+
+    <string name="cancel">Cancel</string>
+
+    <string name="delete">Delete</string>
+
+    <string name="edit">Edit</string>
+
+</resources>
